@@ -1,0 +1,248 @@
+<!doctype html>
+<html>
+
+<head>
+	<title>Poddr - Podcasts for the desktop</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0" />
+	<meta name="description" content="Poddr is a free podcast player for Windows, Mac and Linux." />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Outfit&display=swap" rel="stylesheet">
+	<link rel="stylesheet"
+		href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
+	<link rel="stylesheet" href="styles/style.css">
+	<link rel="stylesheet" href="styles/button.css">
+	<link rel="stylesheet" href="styles/scrollbars.css">
+	<link rel="icon" href="favicon.ico">
+	<script src="scripts/script.js"></script>
+	<script defer src="scripts/navigation.js"></script>
+	<title>Poddr</title>
+</head>
+
+<body id="page">
+	<header>
+		<section id="header-left">
+			<section id="header-logo">
+				<a onclick="navigateTo('#top')">
+					<img class="logo" src="images/icon.png">
+				</a>
+				<a onclick="navigateTo('#top')">
+					<h1 id="header-title">Poddr</h1>
+				</a>
+			</section>
+			<section id="header-socials">
+				<a href="https://github.com/Sn8z/Poddr" target="_blank" class="icon-button"><i class="lab la-github"></i></a>
+				<a href="https://twitter.com/sn8z" class="icon-button" target="_blank"><i class="lab la-twitter"></i></a>
+			</section>
+		</section>
+		<nav>
+			<a onclick="navigateTo('#features')"><i class="lar la-list-alt"></i> Features</a>
+			<a onclick="navigateTo('#downloads')"><i class="las la-cloud-download-alt"></i> Downloads</a>
+			<a onclick="navigateTo('#foss')"><i class="las la-code-branch"></i> Open Source</a>
+			<a onclick="navigateTo('#donate')"><i class="las la-donate"></i> Donate</a>
+			<a onclick="navigateTo('#contact')"><i class="lar la-envelope"></i> Contact</a>
+		</nav>
+		<div id="hamburger" onclick="toggleNav()">
+			<div></div>
+			<div></div>
+			<div></div>
+		</div>
+	</header>
+	<main>
+		<a class="anchor" id="top"></a>
+		<section id="landing-section">
+			<section id="landing-info">
+				<h1>Podcasts for the desktop</h1>
+				<p>Poddr is a free podcast player for Windows, Mac and Linux.</p>
+				<button class="download-button" onclick="navigateTo('#downloads')"><i class="las la-cloud-download-alt"></i>
+					Download</button>
+			</section>
+			<section id="landing-image">
+				<img src="images/poddr.png">
+			</section>
+		</section>
+		<section class="content">
+			<a class="anchor" id="features"></a>
+			<h2>Features</h2>
+			<article class="feature-article">
+				<section class="feature-image">
+					<img src="images/ui.png">
+				</section>
+				<section class="feature-text">
+					<h3>Elegant and customizable UI</h3>
+					<p>Poddr focuses on a simple and modern UI that lets the user modify the appearance to their own liking. There
+						are plenty of themes and the option of setting your own accent color to match your setup.</p>
+				</section>
+			</article>
+			<article class="feature-article">
+				<section class="feature-text">
+					<h3>Local library with your favourites</h3>
+					<p>Follow your favourite podcast RSS feeds and store your library locally without any need for an online
+						account or signup.</p>
+				</section>
+				<section class="feature-image">
+					<img src="images/heart.png">
+				</section>
+			</article>
+			<article class="feature-article">
+				<section class="feature-image">
+					<img src="images/ei.png">
+				</section>
+				<section class="feature-text">
+					<h3>Export & Import OPML</h3>
+					<p>Poddr has builtin support for importing and exporting OPML feeds which means you can easily move your
+						podcast library between Poddr and other podcatchers.</p>
+				</section>
+			</article>
+			<article class="feature-article">
+				<section class="feature-text">
+					<h3>Offline playback</h3>
+					<p>Planning a roadtrip where you know there'll be a limited connection to the internet? Then download your
+						favourite episodes in advance and enjoy them without an active connection.</p>
+				</section>
+				<section class="feature-image">
+					<img src="images/eq.png">
+				</section>
+			</article>
+			<article class="feature-article">
+				<section class="feature-image">
+					<img src="images/shelf.png">
+				</section>
+				<section class="feature-text">
+					<h3>iTunes Library</h3>
+					<p>Poddr uses iTunes API for toplists and search funtionality which lets you explore the largest database of
+						podcasts in the world, and if you can't find your podcast you can instead manually add its RSS feed.</p>
+				</section>
+			</article>
+			<article class="feature-article">
+				<section class="feature-text">
+					<h3>Desktop Integration</h3>
+					<p>Poddr is built to integrate with most desktop environments on the market. This means that mediakeys and
+						other system integrations works out of the box.</p>
+				</section>
+				<section class="feature-image">
+					<img src="images/desktop.png">
+				</section>
+			</article>
+
+			<div role="separator" class="separator-lg"></div>
+
+			<a class="anchor" id="downloads"></a>
+			<h2>Downloads</h2>
+			<section id="downloads-section">
+				<article id="windows">
+					<h3>Windows</h3>
+					<a id="exe-download" href="https://github.com/Sn8z/Poddr/releases/download/v2.1.0/Poddr-2.1.0.exe">.exe</a>
+				</article>
+				<article id="linux">
+					<h3>Linux</h3>
+					<a id="appimage-download" href="https://github.com/Sn8z/Poddr/releases/download/v2.1.0/Poddr-2.1.0.AppImage">.AppImage</a>
+					<a id="deb-download" href="https://github.com/Sn8z/Poddr/releases/download/v2.1.0/Poddr-2.1.0.deb">.deb</a>
+					<a href="https://snapcraft.io/poddr" target="_blank">snap</a>
+				</article>
+				<article id="mac">
+					<h3>Mac OS</h3>
+					<a id="dmg-download" href="https://github.com/Sn8z/Poddr/releases/download/v2.1.0/Poddr-2.1.0.dmg">.dmg</a>
+				</article>
+			</section>
+			<p>All downloads can also be found at the <a href="https://github.com/Sn8z/Poddr/releases" target="_blank"
+					class="external_link">GitHub releases</a> page!</p>
+
+			<div role="separator" class="separator-lg"></div>
+
+			<a class="anchor" id="foss"></a>
+			<h2>Open Source</h2>
+			<p>Poddr is free open source software (FOSS) and that means that the full codebase is available online for
+				everyone to read, learn from and contribute to.</p>
+			<p>Contributions can come in different shapes. Everything from donations, bug fixes, bug reports, code features to
+				casual feedback is very valuable.</p>
+			<p>I believe that open source is a vital part of the computer software industry and that through collaboration
+				software becomes better and more secure.</p>
+			<p>If someone doesn't trust the distributed files that Poddr provides through all the different channels they
+				always have the option to compile the project on their own.</p>
+
+			<div role="separator" class="separator-lg"></div>
+
+			<a class="anchor" id="donate"></a>
+			<h2>Donate</h2>
+			<p>If you use and enjoy Poddr please consider making a monetary donation. Poddr is 100% free and there's no ads or
+				tracking of any kind and there never will be. Donations will be used to improve Poddr and will give me the
+				opportunity to spend more time developing the project.</p>
+			<p>In the beginning Poddr was a personal project but have since then grown and become larger and more complex with
+				time. A side effect of this is that more people wants to be heard and more feedback and requests comes in,
+				donations will make it possible for me to continue fulfill other peoples wishes.</p>
+			<p>There are a couple of different options you can choose from when making a donation, check below for the
+				alternatives.</p>
+			<h3>Monthly</h3>
+			<p><a href="https://github.com/sponsors/Sn8z" target="_blank" class="external_link">GitHub</a>
+				Sponsor.</p>
+			<h3>One-time donations</h3>
+			<p>If you prefer to make a one-time donation you can do so through <a href="https://www.paypal.com/paypalme/sn8z"
+					target="_blank" class="external_link">PayPal</a> or <a href="https://ko-fi.com/sneitz" target="_blank"
+					class="external_link">Ko-Fi</a>!</p>
+			<h3>Sponsorship</h3>
+			<p>Do you or your company enjoy Poddr and want your logo to be included in the <a
+					href="https://github.com/Sn8z/Poddr" target="_blank" class="external_link">GitHub</a> repository and here on
+				the
+				website? Then contact me and let's discuss what you've in mind.</p>
+
+			<div role="separator" class="separator-lg"></div>
+
+			<a class="anchor" id="contact"></a>
+
+			<h2>Contact</h2>
+			<h3>Discord</h3>
+			<p>There's a <a href="https://discord.gg/hjjMjkD" target="_blank" class="external_link">Discord server</a> for
+				Poddr where you can ask for
+				help, give feedback or start discussions about Poddr.</p>
+			<h3>Missing a feature?</h3>
+			<p>Is there something you think Poddr can do better or add to its list of features? Then check out our issues at
+				<a href="https://github.com/Sn8z/Poddr" target="_blank" class="external_link">GitHub</a> and add yours if it's
+				missing.
+			</p>
+			<p>If you don't own a GitHub account you can also send me an email at <span
+					class="email">marcus.sneitz@gmail.com</span> with a explanatory
+				subject and detailed content.</p>
+			<h3>Found a bug?</h3>
+			<p>Bugs are difficult to avoid but if you find one please let me know! In the same way you would suggest new
+				features you simply open a new issue on <a href="https://github.com/Sn8z/Poddr" target="_blank"
+					class="external_link">GitHub</a>. Make sure
+				yours is a new bug and try to be as detailed as
+				possible in your report, it helps a lot!</p>
+			<p>If you don't own a GitHub account you can also send me an email at <span
+					class="email">marcus.sneitz@gmail.com</span> with a explanatory
+				subject and detailed content.</p>
+			<h3>Want to chat with me?</h3>
+			<p>If you want to come in contact with me to talk about Poddr or something else unrelated you can preferably do so
+				through email, <a href="https://twitter.com/sn8z" target="_blank" class="external_link">Twitter</a> or the <a
+					href="https://discord.gg/hjjMjkD" target="_blank" class="external_link">Discord server</a>.</p>
+			<p></p>
+		</section>
+	</main>
+	<footer>
+		<section id="footer-left">
+			<img class="logo" src="images/icon.png">
+			<h3>Poddr</h3>
+		</section>
+		<section id="footer-center">
+			<h2>Contact</h2>
+			<a href="https://github.com/Sn8z/Poddr" target="_blank"><i class="lab la-github"></i> GitHub</a>
+			<a href="https://twitter.com/sn8z" target="_blank"><i class="lab la-twitter"></i> Twitter</a>
+			<a href="https://discord.gg/hjjMjkD" target="_blank"><i class="lab la-discord"></i> Discord</a>
+			<a href="mailto:marcus.sneitz@gmail.com"><i class="lar la-envelope"></i> marcus.sneitz@gmail.com</a>
+			<a href="https://www.linkedin.com/in/marcus-sneitz-85b087130/" target="_blank"><i class="lab la-linkedin"></i>
+				LinkedIn</a>
+		</section>
+		<section id="footer-right">
+			<h2>Donate</h2>
+			<a href="https://www.patreon.com/poddr" target="_blank"><i class="lab la-patreon"></i> Patreon</a>
+			<a href="https://github.com/sponsors/Sn8z" target="_blank"><i class="lab la-github"></i> GitHub Sponsor</a>
+			<a href="https://www.paypal.com/paypalme/sn8z" target="_blank"><i class="lab la-paypal"></i> PayPal</a>
+			<a href="https://ko-fi.com/sneitz" target="_blank"><i class="las la-coffee"></i> Ko-Fi</a>
+		</section>
+		<div role="separator" class="separator" id="footer-separator"></div>
+	</footer>
+</body>
+
+</html>
